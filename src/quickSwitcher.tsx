@@ -164,7 +164,7 @@ const openBookmarkInSidebar = async ({
       await window.roamAlphaAPI.ui.rightSidebar.addWindow({
         window: {
           type: "outline",
-          "page-uid": targetUid,
+          "block-uid": targetUid,
         },
       });
     }
